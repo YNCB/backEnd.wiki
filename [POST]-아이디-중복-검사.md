@@ -1,6 +1,6 @@
 |Method| URL | Description|
 |----|------|---------|
-|POST|ams/join/validId|아이디 중복 검사|
+|POST|/ams/join/validId|아이디 중복 검사|
 
 ## Request
 ![image](https://user-images.githubusercontent.com/96917871/188696731-f1c881f5-9cee-4858-a5f2-bc42197d9e2e.png)
