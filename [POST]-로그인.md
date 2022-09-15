@@ -3,13 +3,12 @@
 |POST|/login| 일반 로그인 |
 
 ## Request
-![image](https://user-images.githubusercontent.com/96917871/188696020-f7c28cc9-3c34-4958-9c36-5254afd0d33a.png)
+![image](https://user-images.githubusercontent.com/96917871/190455750-ca5dd708-ae8d-4dcf-be0d-9da4322bf137.png)
 
 
 ## Response
-### 정상로그인 
-![image](https://user-images.githubusercontent.com/96917871/188696091-da0408a0-3ec7-41d1-a29f-cb03e8221d6a.png)
+### 정상로그인(상태코드:200)
+![image](https://user-images.githubusercontent.com/96917871/190455845-1cb9fa50-cc1b-4179-b773-147a3df067d5.png)
 
-### 비밀번호 틀릴 경우, 회원가입 안된 사용자일 경우
-![image](https://user-images.githubusercontent.com/96917871/188696283-8e524a71-36ec-4d20-9705-f18c0b16fbe8.png)
-
+### 비밀번호 틀릴 경우, 회원가입 안된 사용자일 경우 (상태코드:400)
+![image](https://user-images.githubusercontent.com/96917871/190456149-937143a2-bbf8-4909-9d5f-8f3542827c7c.png)
